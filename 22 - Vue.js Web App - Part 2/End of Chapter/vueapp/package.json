@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "start": "npm-run-all -p serve json",
+    "start": "node init && npm-run-all -p serve json",
     "json": "json-server data.js -p 4600",
     "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build"
+    "build": "node init && vue-cli-service build"
   },
   "dependencies": {
     "axios": "^0.21.1",

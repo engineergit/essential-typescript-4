@@ -5,8 +5,8 @@
     "ng": "ng",
     "json": "json-server data.js -p 4600",
     "serve": "ng serve",
-    "start": "npm-run-all -p serve json",
-    "build": "ng build",
+    "start": "node init && npm-run-all -p serve json",
+    "build": "node init && ng build",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e"

@@ -6,7 +6,7 @@
   "scripts": {
     "json": "json-server data.js -p 4600",
     "wds": "webpack serve",
-    "start": "npm-run-all -p json wds"
+    "start": "node init && npm-run-all -p json wds"
   },
   "keywords": [],
   "author": "",
